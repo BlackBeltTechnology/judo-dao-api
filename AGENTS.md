@@ -62,7 +62,7 @@ This is a single-module project (no Maven submodules). All source lives in one p
 ### Core Technologies
 - **Java 21** — source and target
 - **Eclipse EMF (ECore)** — `org.eclipse.emf.ecore` 2.12.0 — metamodel types (`EClass`, `EAttribute`, `EReference`) used throughout the DAO interface
-- **Lombok** 1.18.34 — `@Builder`, `@Getter`, `@Data`, `@NonNull`, `@Singular`
+- **Lombok** 1.18.48 — `@Builder`, `@Getter`, `@Data`, `@NonNull`, `@Singular`
 - **Jackson** 2.17.2 — `jackson-databind` + `jackson-datatype-jsr310` (JavaTimeModule) for JSON serialization in `PayloadImpl`
 - **Google Guava** 30.0-jre — utility library
 - **OSGi** 6.0.0 — `org.osgi.core`, `osgi.cmpn`, `org.osgi.annotation` for bundle packaging
@@ -72,11 +72,11 @@ This is a single-module project (no Maven submodules). All source lives in one p
 - **Maven Wrapper** (`./mvnw`) included in repository
 - **maven-bundle-plugin** 5.1.8 — OSGi bundle packaging, exports `hu.blackbelt.judo.dao.api*`
 - **flatten-maven-plugin** 1.3.0 — CI-friendly `${revision}` version resolution
-- **JaCoCo** 0.8.12 — code coverage
+- **JaCoCo** 0.8.16 — code coverage
 - **SonarQube** — static analysis integration
 - **JUnit 5** (Jupiter) 5.9.1 — unit testing
 - **Hamcrest** 2.2 — matcher assertions
-- **Mockito** 4.8.0 — mocking
+- **Mockito** 5.25.0 — mocking
 - **Surefire** 3.5.1 — test execution with `--add-opens` for Java module system reflection
 
 ## Build Commands
